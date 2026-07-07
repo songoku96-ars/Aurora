@@ -1,0 +1,69 @@
+/* ============================================================
+   PROJECT AURORA — TIMELINE (Chapter 5)
+   ============================================================ */
+
+.timeline-wrap {
+  position: relative;
+  width: 100%;
+  max-width: var(--content-narrow);
+}
+
+.timeline-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 40px;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, var(--color-accent-gold), transparent);
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: var(--space-2xl);
+  padding-bottom: var(--space-xl);
+  cursor: pointer;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 36px;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-accent-gold);
+  box-shadow: var(--shadow-glow-gold);
+}
+
+.timeline-date {
+  font-size: var(--fs-small);
+  letter-spacing: var(--ls-wider);
+  text-transform: uppercase;
+  color: var(--color-accent-gold);
+}
+
+.timeline-title {
+  margin-top: var(--space-2xs);
+  font-family: var(--font-heading);
+  font-size: var(--fs-h3);
+}
+
+.timeline-body {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height var(--duration-slow) var(--ease-out-slow),
+              opacity var(--duration-base) var(--ease-soft);
+}
+
+.timeline-item.is-expanded .timeline-body {
+  max-height: 600px;
+  opacity: 1;
+  margin-top: var(--space-sm);
+}
+
+.timeline-body img {
+  border-radius: var(--radius-md);
+  margin-top: var(--space-sm);
+}

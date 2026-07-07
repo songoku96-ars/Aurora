@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="A living, cinematic love letter — Project Aurora." />
+  <title>Aurora — Our Story</title>
+
+  <!-- ============================= -->
+  <!-- CSS LOAD ORDER (fixed)        -->
+  <!-- ============================= -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/loader.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/letter.css" />
+  <link rel="stylesheet" href="css/gallery.css" />
+  <link rel="stylesheet" href="css/timeline.css" />
+  <link rel="stylesheet" href="css/reasons.css" />
+  <link rel="stylesheet" href="css/envelopes.css" />
+  <link rel="stylesheet" href="css/jar.css" />
+  <link rel="stylesheet" href="css/calendar.css" />
+  <link rel="stylesheet" href="css/bucket.css" />
+  <link rel="stylesheet" href="css/music.css" />
+  <link rel="stylesheet" href="css/videos.css" />
+  <link rel="stylesheet" href="css/future.css" />
+  <link rel="stylesheet" href="css/ending.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ============================= -->
+  <!-- SHARED LIVING BACKGROUND      -->
+  <!-- Rendered behind every chapter -->
+  <!-- ============================= -->
+  <canvas id="aurora-background" aria-hidden="true"></canvas>
+  <div id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ============================= -->
+  <!-- MAIN APP CONTAINER            -->
+  <!-- ============================= -->
+  <main id="app">
+
+    <!-- Chapter 1 — Loading Screen -->
+    <section id="chapter-loader" class="chapter" data-chapter="1" aria-label="Loading">
+    </section>
+
+    <!-- Chapter 2 — Welcome / Hero -->
+    <section id="chapter-hero" class="chapter" data-chapter="2" aria-label="Welcome" hidden>
+    </section>
+
+    <!-- Chapter 3 — Love Letter -->
+    <section id="chapter-letter" class="chapter" data-chapter="3" aria-label="Love Letter" hidden>
+    </section>
+
+    <!-- Chapter 4 — Memory Gallery -->
+    <section id="chapter-gallery" class="chapter" data-chapter="4" aria-label="Memory Gallery" hidden>
+    </section>
+
+    <!-- Chapter 5 — Timeline -->
+    <section id="chapter-timeline" class="chapter" data-chapter="5" aria-label="Our Timeline" hidden>
+    </section>
+
+    <!-- Chapter 6 — 100 Reasons -->
+    <section id="chapter-reasons" class="chapter" data-chapter="6" aria-label="100 Reasons I Love You" hidden>
+    </section>
+
+    <!-- Chapter 7 — Open When -->
+    <section id="chapter-envelopes" class="chapter" data-chapter="7" aria-label="Open When Letters" hidden>
+    </section>
+
+    <!-- Chapter 8 — Love Jar -->
+    <section id="chapter-jar" class="chapter" data-chapter="8" aria-label="Love Jar" hidden>
+    </section>
+
+    <!-- Chapter 9 — 365 Notes -->
+    <section id="chapter-calendar" class="chapter" data-chapter="9" aria-label="365 Days of Notes" hidden>
+    </section>
+
+    <!-- Chapter 10 — Bucket List -->
+    <section id="chapter-bucket" class="chapter" data-chapter="10" aria-label="Bucket List" hidden>
+    </section>
+
+    <!-- Chapter 11 — Music Room -->
+    <section id="chapter-music" class="chapter" data-chapter="11" aria-label="Music Room" hidden>
+    </section>
+
+    <!-- Chapter 12 — Videos -->
+    <section id="chapter-videos" class="chapter" data-chapter="12" aria-label="Videos" hidden>
+    </section>
+
+    <!-- Chapter 13 — Hidden Secrets (no dedicated section; lives across the whole site) -->
+
+    <!-- Chapter 14 — Future -->
+    <section id="chapter-future" class="chapter" data-chapter="14" aria-label="Our Future" hidden>
+    </section>
+
+    <!-- Chapter 15 — Ending -->
+    <section id="chapter-ending" class="chapter" data-chapter="15" aria-label="Ending" hidden>
+    </section>
+
+  </main>
+
+  <!-- ============================= -->
+  <!-- JS LOAD ORDER (fixed)         -->
+  <!-- Core utilities first,         -->
+  <!-- then engine, then chapters    -->
+  <!-- ============================= -->
+  <script src="js/helpers.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/loader.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/story.js"></script>
+  <script src="js/letter.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/reasons.js"></script>
+  <script src="js/envelopes.js"></script>
+  <script src="js/jar.js"></script>
+  <script src="js/calendar.js"></script>
+  <script src="js/bucket.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/videos.js"></script>
+  <script src="js/future.js"></script>
+  <script src="js/ending.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>

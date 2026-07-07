@@ -1,0 +1,149 @@
+/* ============================================================
+   PROJECT AURORA — BASE
+   Purpose: Global typography, body setup, and the shared
+   .chapter layout pattern used by every section in index.html.
+   Builds directly on reset.css and variables.css.
+   ============================================================ */
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+}
+
+body {
+  position: relative;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-wide);
+  color: var(--color-text-primary);
+}
+
+h1 {
+  font-size: var(--fs-h1);
+}
+
+h2 {
+  font-size: var(--fs-h2);
+}
+
+h3 {
+  font-size: var(--fs-h3);
+}
+
+p {
+  font-size: var(--fs-body-lg);
+  color: var(--color-text-muted);
+  max-width: 65ch;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  letter-spacing: var(--ls-wider);
+  text-transform: uppercase;
+  color: var(--color-accent-gold);
+  margin-bottom: var(--space-sm);
+}
+
+/* ---------- SHARED BACKGROUND LAYER ---------- */
+#aurora-background {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: var(--z-background);
+  pointer-events: none;
+}
+
+#cursor-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(232, 163, 184, 0.12) 0%, transparent 70%);
+  transform: translate(-50%, -50%);
+  z-index: var(--z-cursor-glow);
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* ---------- APP / CHAPTER LAYOUT ---------- */
+#app {
+  position: relative;
+  z-index: var(--z-content);
+  width: 100%;
+}
+
+.chapter {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2xl) var(--space-md);
+}
+
+.chapter-inner {
+  width: 100%;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+}
+
+.chapter-inner--narrow {
+  max-width: var(--content-narrow);
+}
+
+/* Utility: visually hidden but accessible to assistive tech */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Utility: primary call-to-action button base */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2xs);
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-glass-border);
+  background: var(--color-glass);
+  color: var(--color-text-primary);
+  font-size: var(--fs-body);
+  letter-spacing: var(--ls-wide);
+  backdrop-filter: blur(12px);
+  transition: transform var(--duration-fast) var(--ease-soft),
+              box-shadow var(--duration-fast) var(--ease-soft),
+              background var(--duration-fast) var(--ease-soft);
+}
+
+.btn:hover,
+.btn:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow-rose);
+  background: rgba(247, 243, 238, 0.1);
+}

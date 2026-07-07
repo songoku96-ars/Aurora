@@ -1,0 +1,52 @@
+/* ============================================================
+   PROJECT AURORA — MUSIC ROOM (Chapter 11)
+   ============================================================ */
+
+.music-player {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  width: 100%;
+  max-width: var(--content-narrow);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-glass-border);
+  background: var(--color-glass);
+  backdrop-filter: blur(16px);
+}
+
+.music-visualizer {
+  width: 140px;
+  height: 60px;
+}
+
+.music-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex: 1;
+}
+
+.music-play-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--color-glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.music-track-info {
+  flex: 1;
+}
+
+.music-track-title {
+  font-family: var(--font-heading);
+}
+
+.music-volume {
+  width: 100px;
+  accent-color: var(--color-accent-gold);
+}

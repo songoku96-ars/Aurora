@@ -1,0 +1,62 @@
+/* ============================================================
+   PROJECT AURORA — RESPONSIVE
+   Breakpoint adjustments layered on top of every chapter file.
+   Mobile-first tokens already scale via clamp(); this file
+   handles layout shifts, not font sizing.
+   ============================================================ */
+
+@media (max-width: 1024px) {
+  .chapter {
+    padding: var(--space-xl) var(--space-md);
+  }
+
+  .gallery-grid,
+  .reasons-grid,
+  .videos-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .calendar-grid {
+    grid-template-columns: repeat(15, 1fr) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .chapter {
+    padding: var(--space-lg) var(--space-sm);
+    min-height: 100svh;
+  }
+
+  .gallery-grid,
+  .reasons-grid,
+  .videos-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .calendar-grid {
+    grid-template-columns: repeat(10, 1fr) !important;
+  }
+
+  .timeline-line {
+    left: 20px !important;
+  }
+
+  .timeline-item {
+    padding-left: var(--space-lg) !important;
+  }
+
+  .music-player {
+    flex-direction: column !important;
+    gap: var(--space-sm) !important;
+  }
+
+  #cursor-glow {
+    display: none;
+  }
+}
+
+@media (hover: none) {
+  #cursor-glow {
+    display: none;
+  }
+}

@@ -1,0 +1,76 @@
+/* ============================================================
+   PROJECT AURORA — LOADER (Chapter 1)
+   Black screen -> stars -> aurora -> heart glow -> welcome line.
+   ============================================================ */
+
+#chapter-loader {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  background: var(--color-navy-deep);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity var(--duration-cinematic) var(--ease-out-slow),
+              visibility var(--duration-cinematic) var(--ease-out-slow);
+}
+
+#chapter-loader.is-leaving {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loader-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  text-align: center;
+  opacity: 0;
+  animation: aurora-fade-in var(--duration-slow) var(--ease-out-slow) 300ms forwards;
+}
+
+.loader-heart {
+  width: 64px;
+  height: 64px;
+  opacity: 0.15;
+  transition: opacity 1.2s var(--ease-soft), filter 1.2s var(--ease-soft);
+}
+
+.loader-heart.is-glowing {
+  opacity: 1;
+  filter: drop-shadow(0 0 24px rgba(232, 163, 184, 0.8));
+  animation: aurora-heartbeat 1.6s ease-in-out infinite;
+}
+
+.loader-line {
+  font-family: var(--font-heading);
+  font-size: var(--fs-h3);
+  color: var(--color-text-primary);
+  max-width: 20ch;
+  opacity: 0;
+  letter-spacing: var(--ls-wide);
+  transition: opacity 1.4s var(--ease-out-slow);
+}
+
+.loader-line.is-visible {
+  opacity: 1;
+}
+
+.loader-progress {
+  width: 160px;
+  height: 2px;
+  background: rgba(247, 243, 238, 0.15);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.loader-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--color-rose-pink), var(--color-soft-gold));
+  transition: width 0.4s var(--ease-soft);
+}

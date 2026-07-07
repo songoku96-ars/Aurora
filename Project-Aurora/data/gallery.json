@@ -1,0 +1,12 @@
+{
+  "items": [
+    { "src": "assets/images/memory-01.jpg", "title": "The day we met", "date": "" },
+    { "src": "assets/images/memory-02.jpg", "title": "Our first trip", "date": "" },
+    { "src": "assets/images/memory-03.jpg", "title": "That rainy afternoon", "date": "" },
+    { "src": "assets/images/memory-04.jpg", "title": "A random Tuesday, somehow perfect", "date": "" }
+  ],
+  "videos": [
+    { "src": "assets/videos/memory-01.mp4", "poster": "assets/images/memory-01.jpg", "title": "A little moment" },
+    { "src": "assets/videos/memory-02.mp4", "poster": "assets/images/memory-02.jpg", "title": "Another one worth keeping" }
+  ]
+}

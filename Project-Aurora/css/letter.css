@@ -1,0 +1,73 @@
+/* ============================================================
+   PROJECT AURORA — LOVE LETTER (Chapter 3)
+   ============================================================ */
+
+#chapter-letter {
+  background: linear-gradient(180deg, var(--color-bg), var(--color-bg-alt));
+}
+
+.letter-paper {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: var(--space-xl) var(--space-lg);
+  background: var(--color-warm-white);
+  color: #2a2620;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-soft);
+  transform-origin: top center;
+  animation: aurora-unfold var(--duration-cinematic) var(--ease-out-slow) both;
+}
+
+.letter-paper::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(rgba(0,0,0,0.03) 0px, rgba(0,0,0,0.03) 1px, transparent 1px, transparent 32px);
+  pointer-events: none;
+}
+
+.letter-text {
+  font-family: var(--font-script), var(--font-heading);
+  font-size: 1.4rem;
+  line-height: var(--lh-loose);
+  white-space: pre-wrap;
+}
+
+.letter-text .letter-cursor {
+  display: inline-block;
+  width: 2px;
+  background: currentColor;
+  margin-left: 2px;
+  animation: aurora-twinkle 0.9s steps(1) infinite;
+}
+
+.letter-signature {
+  margin-top: var(--space-lg);
+  font-family: var(--font-script);
+  font-size: 2rem;
+  opacity: 0;
+  transition: opacity 1.2s var(--ease-soft) 0.4s;
+}
+
+.letter-signature.is-visible {
+  opacity: 1;
+}
+
+.letter-progress {
+  width: 100%;
+  max-width: 640px;
+  margin: var(--space-md) auto 0;
+  height: 2px;
+  background: rgba(247, 243, 238, 0.15);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.letter-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: var(--color-accent-gold);
+  transition: width 0.2s linear;
+}

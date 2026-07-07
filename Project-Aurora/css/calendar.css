@@ -1,0 +1,64 @@
+/* ============================================================
+   PROJECT AURORA — 365 NOTES CALENDAR (Chapter 9)
+   ============================================================ */
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  gap: 6px;
+  width: 100%;
+}
+
+.calendar-day {
+  aspect-ratio: 1 / 1;
+  border-radius: 4px;
+  background: var(--color-glass);
+  border: 1px solid var(--color-glass-border);
+  cursor: pointer;
+  transition: transform var(--duration-fast), background var(--duration-fast);
+}
+
+.calendar-day:hover {
+  transform: scale(1.15);
+}
+
+.calendar-day.is-opened {
+  background: var(--color-accent-gold);
+  border-color: var(--color-accent-gold);
+}
+
+.calendar-day.is-locked {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
+.calendar-note-modal {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-overlay-dark);
+  backdrop-filter: blur(16px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--duration-base), visibility var(--duration-base);
+}
+
+.calendar-note-modal.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.calendar-note-paper {
+  max-width: 420px;
+  padding: var(--space-xl);
+  background: var(--color-warm-white);
+  color: #2a2620;
+  text-align: center;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-script), var(--font-heading);
+  font-size: 1.3rem;
+  box-shadow: var(--shadow-soft);
+}

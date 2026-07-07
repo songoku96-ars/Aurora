@@ -1,0 +1,91 @@
+/* ============================================================
+   PROJECT AURORA — 100 REASONS (Chapter 6)
+   ============================================================ */
+
+.reasons-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-lg);
+}
+
+.reasons-search {
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-glass-border);
+  background: var(--color-glass);
+  color: var(--color-text-primary);
+  min-width: 220px;
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+  width: 100%;
+}
+
+.reason-card {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.reason-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform var(--duration-base) var(--ease-out-slow);
+  border-radius: var(--radius-md);
+}
+
+.reason-card.is-flipped .reason-card-inner {
+  transform: rotateY(180deg);
+}
+
+.reason-card-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md);
+  text-align: center;
+  border-radius: var(--radius-md);
+  backface-visibility: hidden;
+  border: 1px solid var(--color-glass-border);
+  background: var(--color-glass);
+}
+
+.reason-card-face--back {
+  transform: rotateY(180deg);
+  background: linear-gradient(135deg, rgba(232,163,184,0.15), rgba(184,169,217,0.15));
+  font-family: var(--font-heading);
+}
+
+.reason-number {
+  position: absolute;
+  top: var(--space-sm);
+  left: var(--space-sm);
+  font-size: var(--fs-small);
+  color: var(--color-accent-gold);
+}
+
+.reason-favorite {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  font-size: 1.1rem;
+  opacity: 0.5;
+  transition: opacity var(--duration-fast), transform var(--duration-fast);
+}
+
+.reason-favorite.is-favorited {
+  opacity: 1;
+  color: var(--color-accent-primary);
+  transform: scale(1.15);
+}

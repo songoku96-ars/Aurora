@@ -1,0 +1,14 @@
+{
+  "main": {
+    "signature": "Forever yours",
+    "body": "If you are reading this, it means this little world finally exists.\n\nEvery line of code here was written the way I think about you: patiently, carefully, and with a lot of love hidden in the details.\n\nThank you for being my favorite place."
+  },
+  "openWhen": [
+    { "id": "sad", "label": "Open when you're sad", "body": "Take a breath. This feeling is not forever, and I am not going anywhere." },
+    { "id": "missing-me", "label": "Open when you miss me", "body": "Close your eyes. I promise I am thinking of you too, right now." },
+    { "id": "proud", "label": "Open when you need a reminder", "body": "I am so proud of you, today and every day." },
+    { "id": "cant-sleep", "label": "Open when you can't sleep", "body": "Count the little things we've laughed about instead of sheep. I'll be here in the morning." },
+    { "id": "celebrate", "label": "Open when something good happens", "body": "Tell me everything. I want to celebrate every win with you, big or small." },
+    { "id": "bad-day", "label": "Open when you've had a bad day", "body": "Bad days don't cancel good relationships. Come here, vent, and let me take care of you." }
+  ]
+}

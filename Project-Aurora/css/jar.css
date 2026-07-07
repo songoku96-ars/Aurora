@@ -1,0 +1,78 @@
+/* ============================================================
+   PROJECT AURORA — LOVE JAR (Chapter 8)
+   ============================================================ */
+
+.jar-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.jar-svg {
+  width: 220px;
+  height: 280px;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.4));
+}
+
+.jar-glass {
+  fill: rgba(247, 243, 238, 0.08);
+  stroke: rgba(247, 243, 238, 0.35);
+  stroke-width: 2;
+}
+
+.jar-paper {
+  fill: var(--color-soft-gold);
+  opacity: 0.9;
+}
+
+.jar-count {
+  font-family: var(--font-heading);
+  font-size: var(--fs-h3);
+  color: var(--color-accent-gold);
+}
+
+.jar-draw-btn {
+  margin-top: var(--space-sm);
+}
+
+.jar-note-modal {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-overlay-dark);
+  backdrop-filter: blur(16px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--duration-base), visibility var(--duration-base);
+}
+
+.jar-note-modal.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.jar-note-paper {
+  max-width: 420px;
+  padding: var(--space-xl);
+  background: var(--color-warm-white);
+  color: #2a2620;
+  text-align: center;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-script), var(--font-heading);
+  font-size: 1.4rem;
+  box-shadow: var(--shadow-soft);
+  animation: aurora-fade-scale var(--duration-base) var(--ease-out-slow) both;
+}
+
+.jar-confetti-piece {
+  position: fixed;
+  top: -10px;
+  width: 8px;
+  height: 14px;
+  z-index: var(--z-overlay);
+  animation: aurora-confetti-fall 2.6s ease-in forwards;
+}

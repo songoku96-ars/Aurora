@@ -1,0 +1,28 @@
+/* ============================================================
+   PROJECT AURORA — FUTURE (Chapter 14)
+   ============================================================ */
+
+#chapter-future {
+  background: radial-gradient(ellipse at 50% 70%, rgba(232,163,184,0.1), transparent 60%);
+}
+
+.future-list {
+  width: 100%;
+  max-width: var(--content-narrow);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.future-item {
+  padding: var(--space-md) var(--space-lg);
+  border-left: 2px solid var(--color-accent-gold);
+  background: var(--color-glass);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+.future-item-title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-h3);
+  margin-bottom: var(--space-2xs);
+}

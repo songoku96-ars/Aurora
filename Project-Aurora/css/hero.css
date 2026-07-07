@@ -1,0 +1,41 @@
+/* ============================================================
+   PROJECT AURORA — HERO (Chapter 2)
+   Welcome Princess / Begin Our Story
+   ============================================================ */
+
+#chapter-hero {
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 30%, rgba(184, 169, 217, 0.12), transparent 60%);
+}
+
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  max-width: var(--content-narrow);
+}
+
+.hero-title {
+  font-family: var(--font-script), var(--font-heading);
+  font-size: var(--fs-hero);
+  color: var(--color-text-primary);
+  text-shadow: var(--shadow-glow-rose);
+}
+
+.hero-subtitle {
+  font-family: var(--font-body);
+  font-size: var(--fs-body-lg);
+  color: var(--color-text-muted);
+  letter-spacing: var(--ls-wide);
+}
+
+.hero-heart-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: var(--space-sm);
+}
+
+.hero-cta {
+  margin-top: var(--space-md);
+}

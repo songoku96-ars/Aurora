@@ -1,0 +1,23 @@
+{
+  "items": [
+    { "date": "The Beginning", "title": "The day we met", "body": "Every story needs a first page. This was ours — ordinary, until it wasn't." },
+    { "date": "Chapter Two", "title": "Our first date", "body": "Nervous laughter and a conversation that never really ended." },
+    { "date": "Chapter Three", "title": "The first 'I love you'", "body": "Said quietly, meant completely." },
+    { "date": "Chapter Four", "title": "Our first trip together", "body": "New places feel better when you're the one exploring them with me." },
+    { "date": "Today", "title": "Right now", "body": "Still choosing you, every single day." }
+  ],
+  "bucketList": [
+    "Watch the sunrise together",
+    "Take a spontaneous road trip",
+    "Learn a recipe together and cook it as a team",
+    "Write each other a letter to open in 10 years",
+    "Go somewhere neither of us has been before",
+    "Have a slow, no-plans Sunday once a month",
+    "Plant something together and watch it grow"
+  ],
+  "future": [
+    { "title": "A home that feels like us", "body": "Somewhere quiet, full of little things that remind us of this year." },
+    { "title": "More adventures", "body": "New cities, new stories, always together." },
+    { "title": "Growing old, slowly", "body": "Still choosing each other, decades from now." }
+  ]
+}

@@ -1,0 +1,80 @@
+/* ============================================================
+   PROJECT AURORA — MEMORY GALLERY (Chapter 4)
+   ============================================================ */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  width: 100%;
+}
+
+.gallery-item {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--color-glass);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--duration-base) var(--ease-out-slow);
+}
+
+.gallery-item:hover,
+.gallery-item:focus-visible {
+  transform: translateY(-6px) scale(1.02);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-item-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: var(--space-sm);
+  background: linear-gradient(180deg, transparent, rgba(5,7,13,0.85));
+  color: var(--color-warm-white);
+  font-size: var(--fs-small);
+}
+
+.gallery-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-overlay-dark);
+  backdrop-filter: blur(20px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--duration-base) var(--ease-soft), visibility var(--duration-base) var(--ease-soft);
+}
+
+.gallery-lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.gallery-lightbox-figure {
+  max-width: 90vw;
+  max-height: 80vh;
+  text-align: center;
+}
+
+.gallery-lightbox-figure img {
+  max-height: 70vh;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+}
+
+.gallery-lightbox-close {
+  position: absolute;
+  top: var(--space-lg);
+  right: var(--space-lg);
+  font-size: 1.5rem;
+  color: var(--color-warm-white);
+}

@@ -1,0 +1,38 @@
+/* ============================================================
+   PROJECT AURORA — ENDING (Chapter 15)
+   ============================================================ */
+
+#chapter-ending {
+  text-align: center;
+  background: var(--color-navy-deep);
+}
+
+.ending-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.ending-line {
+  font-family: var(--font-script), var(--font-heading);
+  font-size: var(--fs-hero);
+  opacity: 0;
+  transition: opacity 1.6s var(--ease-out-slow);
+}
+
+.ending-line.is-visible {
+  opacity: 1;
+}
+
+.ending-credits {
+  margin-top: var(--space-xl);
+  font-size: var(--fs-small);
+  color: var(--color-text-muted);
+  letter-spacing: var(--ls-wider);
+  text-transform: uppercase;
+}
+
+.ending-replay-btn {
+  margin-top: var(--space-md);
+}
